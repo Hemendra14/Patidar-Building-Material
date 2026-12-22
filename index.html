@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b57">
+  <meta name="description" content="Patidar Building Material, Rathariya & Asoda. Quality cement, sariya, sand, crusher gitti and bricks. Call or WhatsApp for orders.">
+  <title>Patidar Building Material | PBM</title>
+  <style>
+    :root{
+      --navy:#102b57;--blue:#174b91;--red:#d71920;--gold:#ffbd22;
+      --ink:#17243a;--muted:#667085;--paper:#f5f7fb;--white:#fff;
+      --line:#e7ebf2;--shadow:0 18px 50px rgba(16,43,87,.12);
+      --radius:22px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--white)}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1140px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--navy);color:#fff;font-size:13px}
+    .topbar .container{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+    .topbar span{display:flex;align-items:center;gap:7px}
+    header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:12px;min-width:0}
+    .brand-mark{width:49px;height:49px;border-radius:15px;background:linear-gradient(145deg,var(--red),#a90d16);color:#fff;display:grid;place-items:center;font-weight:950;font-size:19px;box-shadow:0 7px 18px #d7192033}
+    .brand-name{font-weight:900;letter-spacing:-.5px;color:var(--navy);font-size:20px;line-height:1.05}
+    .brand-name small{display:block;color:var(--red);font-size:10px;letter-spacing:2px;margin-top:5px}
+    nav{display:flex;align-items:center;gap:28px;color:#46536a;font-size:14px;font-weight:700}
+    nav a:hover{color:var(--red)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:13px 19px;font-weight:800;font-size:14px;cursor:pointer;transition:.2s}
+    .nav-cta{background:var(--red);color:white}
+    .btn:hover,.nav-cta:hover{transform:translateY(-2px);filter:brightness(.96)}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#0d2854 0%,#174b91 62%,#2464a6 100%);color:#fff;padding:82px 0 78px}
+    .hero:before{content:"";position:absolute;width:500px;height:500px;border:1px solid #ffffff20;border-radius:50%;right:-120px;top:-210px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}
+    .hero:after{content:"";position:absolute;width:260px;height:260px;background:#ffbd221c;border-radius:50%;right:18%;bottom:-190px}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:#ffe08a;background:#ffffff14;border:1px solid #ffffff25;padding:8px 13px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.8px}
+    h1{font-size:clamp(38px,5.3vw,64px);line-height:1.05;letter-spacing:-2px;margin:22px 0 18px;max-width:720px}
+    h1 em{font-style:normal;color:#ffd15b}
+    .hero p{color:#e0e9f7;font-size:17px;line-height:1.75;max-width:590px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn-primary{background:var(--gold);color:#182b48}
+    .btn-outline{border:1px solid #ffffff70;color:#fff;background:#ffffff0b}
+    .hero-note{margin-top:25px;color:#d5e2f4;font-size:13px}
+    .hero-card{background:#fff;color:var(--ink);border-radius:26px;padding:26px;box-shadow:0 25px 70px #071a3d55;transform:rotate(1.5deg)}
+    .hero-card-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:17px}
+    .hero-card-head strong{font-size:17px;color:var(--navy)}
+    .mini-logo{background:#fff0f0;color:var(--red);font-size:12px;font-weight:950;padding:9px 11px;border-radius:10px}
+    .supply-list{display:grid;gap:15px;padding:19px 0 4px}
+    .supply{display:flex;align-items:center;gap:13px}
+    .supply-icon{width:42px;height:42px;border-radius:13px;background:#f0f4fb;display:grid;place-items:center;font-size:21px}
+    .supply strong{display:block;font-size:14px;color:var(--navy)}
+    .supply small{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+    .brands{background:#fff;padding:23px 0;border-bottom:1px solid var(--line)}
+    .brands-row{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}
+    .brands-label{color:var(--muted);font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+    .brand-pill{border:1px solid var(--line);border-radius:12px;padding:12px 22px;font-weight:950;font-size:18px;color:#1c3153}
+    .brand-pill.ambuja{color:#235caa}.brand-pill.ultra{color:#1b1b1b;background:#fffce7;border-color:#f3e7a2}
+    section{padding:78px 0}
+    .section-head{text-align:center;max-width:660px;margin:0 auto 38px}
+    .kicker{color:var(--red);font-size:12px;font-weight:900;letter-spacing:1.7px;text-transform:uppercase}
+    h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-1px;color:var(--navy);margin:10px 0 12px}
+    .section-head p{color:var(--muted);line-height:1.7;margin:0}
+    .products{background:var(--paper)}
+    .product-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+    .product-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px 18px;min-height:190px;box-shadow:0 5px 20px #142b4b08;transition:.2s}
+    .product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .product-icon{width:54px;height:54px;border-radius:16px;background:#eef3fb;display:grid;place-items:center;font-size:27px;margin-bottom:18px}
+    .product-card h3{margin:0 0 7px;color:var(--navy);font-size:16px}
+    .product-card p{font-size:12px;line-height:1.55;color:var(--muted);margin:0}
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .why-card{padding:24px;border:1px solid var(--line);border-radius:18px}
+    .why-card .symbol{font-size:25px}
+    .why-card h3{font-size:16px;color:var(--navy);margin:13px 0 7px}
+    .why-card p{font-size:13px;color:var(--muted);line-height:1.65;margin:0}
+    .order-band{background:linear-gradient(110deg,#fff8e7,#fff);border-top:1px solid #f6e8bd;border-bottom:1px solid #f6e8bd}
+    .order-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .order-inner h2{margin:0 0 8px}.order-inner p{color:var(--muted);margin:0;line-height:1.6}
+    .contact{background:var(--paper)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+    .contact-panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:27px}
+    .contact-panel h3{color:var(--navy);font-size:20px;margin:0 0 8px}
+    .contact-panel>p{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 22px}
+    .phone-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0;border-top:1px solid var(--line)}
+    .phone-info small{display:block;color:var(--muted);font-size:11px;margin-bottom:4px}
+    .phone-info strong{font-size:18px;color:var(--navy);letter-spacing:.3px}
+    .phone-actions{display:flex;gap:7px}
+    .round-action{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:17px}
+    .call{background:var(--blue)}.wa{background:#159b59}
+    .location-box{padding:15px 0;border-top:1px solid var(--line);display:flex;gap:12px}
+    .location-box .pin{font-size:21px}
+    .location-box strong{display:block;color:var(--navy);font-size:15px}
+    .location-box small{display:block;color:var(--muted);margin-top:4px}
+    footer{background:#0b2044;color:#fff;padding:32px 0}
+    .footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-brand{font-weight:900;font-size:17px}.footer-brand small{display:block;color:#b8c7dd;font-size:11px;font-weight:500;margin-top:5px}
+    footer p{font-size:12px;color:#b8c7dd;margin:0}
+    .floating-wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#159b59;color:#fff;font-size:27px;box-shadow:0 10px 28px #159b5960}
+    .order-select{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+    .order-select a{font-size:12px;font-weight:800;color:var(--blue);background:#edf4ff;padding:9px 12px;border-radius:9px}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr .8fr;gap:25px}.product-grid{grid-template-columns:repeat(3,1fr)}nav{gap:15px}}
+    @media(max-width:680px){
+      .container{width:min(100% - 30px,540px)}
+      .topbar .container{justify-content:center}
+      .nav{height:68px}.brand-name{font-size:17px}.brand-mark{width:43px;height:43px}
+      nav{display:none}.nav-cta{padding:11px 13px;font-size:12px}
+      .hero{padding:58px 0 55px}.hero-grid{grid-template-columns:1fr}.hero-card{transform:none;margin-top:5px}
+      h1{letter-spacing:-1.3px}.hero p{font-size:15px}
+      section{padding:60px 0}.product-grid{grid-template-columns:repeat(2,1fr);gap:11px}
+      .product-card{padding:18px 14px;min-height:175px}
+      .why-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}
+      .order-inner{align-items:flex-start;flex-direction:column}
+      .brands-row{gap:10px}.brand-pill{font-size:15px;padding:10px 15px}
+      .phone-info strong{font-size:16px}
+    }
+    @media(max-width:360px){.product-grid{grid-template-columns:1fr}.phone-row{align-items:flex-start}.phone-actions{gap:5px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>📍 Rathariya &amp; Asoda</span>
+      <span>📞 Call or WhatsApp for orders</span>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Patidar Building Material home">
+        <span class="brand-mark">PBM</span>
+        <span class="brand-name">Patidar Building Material<small>QUALITY • TRUST • SERVICE</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#products">Our Products</a><a href="#about">Why PBM</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Contact Us <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">🏗️ YOUR BUILDING MATERIAL PARTNER</span>
+          <h1>Build Strong.<br><em>Build with Trust.</em></h1>
+          <p>From foundation to finish, get the essential building materials you need at Patidar Building Material. Quality products, dependable service and easy ordering.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">Explore Products <span>→</span></a>
+            <a class="btn btn-outline" href="https://wa.me/917742736254?text=Namaste%20Patidar%20Building%20Material%2C%20I%20want%20to%20enquire%20about%20building%20materials." target="_blank" rel="noopener">WhatsApp Us <span>↗</span></a>
+          </div>
+          <div class="hero-note">मजबूत बिल्डिंग, भरोसेमंद सामग्री — हमारी यही पहचान।</div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-head"><strong>What We Supply</strong><span class="mini-logo">PBM • since day one</span></div>
+          <div class="supply-list">
+            <div class="supply"><span class="supply-icon">🧱</span><div><strong>Bricks</strong><small>ईंट — उत्तम गुणवत्ता</small></div></div>
+            <div class="supply"><span class="supply-icon">🏖️</span><div><strong>Sand (Ret)</strong><small>साफ और अच्छी गुणवत्ता वाली रेत</small></div></div>
+            <div class="supply"><span class="supply-icon">🪨</span><div><strong>Crusher Gitti</strong><small>बिल्डिंग के लिए क्रशर गिट्टी</small></div></div>
+            <div class="supply"><span class="supply-icon">🏢</span><div><strong>Cement &amp; Sariya</strong><small>विश्वसनीय निर्माण सामग्री</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="brands">
+      <div class="container brands-row">
+        <span class="brands-label">Cement brands available</span>
+        <span class="brand-pill ambuja">Ambuja Cement</span>
+        <span class="brand-pill ultra">UltraTech Cement</span>
+      </div>
+    </div>
+
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">OUR PRODUCTS</span>
+          <h2>Everything Your Construction Needs</h2>
+          <p>Choose from our range of essential building materials. Contact us for availability, rates and delivery details.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card"><div class="product-icon">🏢</div><h3>Cement</h3><p>Ambuja Cement and UltraTech Cement for your construction needs.</p></article>
+          <article class="product-card"><div class="product-icon">🔩</div><h3>Sariya (Steel)</h3><p>Steel reinforcement bars for strong and reliable structures.</p></article>
+          <article class="product-card"><div class="product-icon">🏖️</div><h3>Ret (Sand)</h3><p>Quality sand for masonry, plastering and construction work.</p></article>
+          <article class="product-card"><div class="product-icon">🪨</div><h3>Crusher Gitti</h3><p>Crushed stone aggregate for concrete and building work.</p></article>
+          <article class="product-card"><div class="product-icon">🧱</div><h3>Bricks (ईंट)</h3><p>Building bricks for dependable construction.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">WHY CHOOSE PBM</span>
+          <h2>Material You Can Count On</h2>
+          <p>We aim to make sourcing building materials simple and convenient for your home or project.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card"><div class="symbol">⭐</div><h3>Quality Materials</h3><p>Building essentials selected to support strong and lasting construction.</p></div>
+          <div class="why-card"><div class="symbol">🤝</div><h3>Personal Service</h3><p>Speak directly with us to discuss your material requirements and order.</p></div>
+          <div class="why-card"><div class="symbol">🚚</div><h3>Easy Enquiry</h3><p>Call or WhatsApp us to check product availability, pricing and delivery options.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-band">
+      <div class="container order-inner">
+        <div><span class="kicker">READY TO PLACE AN ORDER?</span><h2>Tell Us What Your Site Needs.</h2><p>Send your requirement on WhatsApp and our team can get in touch with you.</p></div>
+        <a class="btn btn-primary" href="https://wa.me/917742736254?text=Namaste%20PBM%2C%20please%20share%20the%20price%20and%20availability%20for%20my%20material%20requirement." target="_blank" rel="noopener">Send Order Enquiry ↗</a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">GET IN TOUCH</span>
+          <h2>Contact Patidar Building Material</h2>
+          <p>For orders, rates or product enquiries, call us or message us directly on WhatsApp.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-panel">
+            <h3>Call or WhatsApp</h3>
+            <p>We’re just a call or message away. Choose either number to connect.</p>
+            <div class="phone-row">
+              <div class="phone-info"><small>PHONE / WHATSAPP 01</small><strong>77427 36254</strong></div>
+              <div class="phone-actions"><a class="round-action call" href="tel:+917742736254" aria-label="Call 7742736254">☎</a><a class="round-action wa" href="https://wa.me/917742736254?text=Namaste%20Patidar%20Building%20Material%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="WhatsApp 7742736254">✆</a></div>
+            </div>
+            <div class="phone-row">
+              <div class="phone-info"><small>PHONE / WHATSAPP 02</small><strong>78510 37565</strong></div>
+              <div class="phone-actions"><a class="round-action call" href="tel:+917851037565" aria-label="Call 7851037565">☎</a><a class="round-action wa" href="https://wa.me/917851037565?text=Namaste%20Patidar%20Building%20Material%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="WhatsApp 7851037565">✆</a></div>
+            </div>
+          </div>
+          <div class="contact-panel">
+            <h3>Our Locations</h3>
+            <p>Visit or contact us for your building material requirements.</p>
+            <div class="location-box"><span class="pin">📍</span><div><strong>Rathariya</strong><small>Patidar Building Material</small></div></div>
+            <div class="location-box"><span class="pin">📍</span><div><strong>Asoda</strong><small>Serving building material requirements</small></div></div>
+            <div class="order-select">
+              <a href="https://wa.me/917742736254?text=Namaste%2C%20please%20share%20your%20shop%20location." target="_blank" rel="noopener">Ask for Directions ↗</a>
+              <a href="#products">View Products →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div class="footer-brand">PBM · Patidar Building Material<small>मजबूत बिल्डिंग, भरोसेमंद सामग्री।</small></div>
+      <p>© <span id="year"></span> Patidar Building Material. All rights reserved.</p>
+    </div>
+  </footer>
+  <a class="floating-wa" href="https://wa.me/917742736254?text=Namaste%20Patidar%20Building%20Material%2C%20I%20have%20a%20building%20material%20enquiry." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">✆</a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
